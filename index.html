@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <title>ReBORN,HERO!!</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <style>
+    body {
+      background-color: #000;
+      color: #fff;
+      font-family: sans-serif;
+      margin: 0;
+      padding: 0;
+    }
+
+    header {
+      background-color: #FFD700;
+      padding: 1em;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    h1 {
+      color: #000;
+      font-size: 2em;
+      animation: slideUp 1.5s ease-out forwards;
+      transform: translateY(100%);
+      opacity: 0;
+    }
+
+    @keyframes slideUp {
+      to {
+        transform: translateY(0);
+        opacity: 1;
+      }
+    }
+
+    nav {
+      position: relative;
+    }
+
+    .menu-toggle {
+      background: none;
+      border: none;
+      font-size: 1.5em;
+      color: #000;
+      cursor: pointer;
+      display: none;
+    }
+
+    .nav-links {
+      display: flex;
+      gap: 1em;
+    }
+
+    .nav-links a {
+      color: #000;
+      text-decoration: none;
+      font-weight: bold;
+    }
+
+    section {
+      padding: 3em 2em;
+      border-bottom: 1px solid #333;
+    }
+
+    section h2 {
+      color: #FFD700;
+      margin-bottom: 1em;
+    }
+
+    /* レスポンシブ対応 */
+    @media (max-width: 600px) {
+      h1 {
+        font-size: 1.5em;
+      }
+
+      .menu-toggle {
+        display: block;
+      }
+
+      .nav-links {
+        display: none;
+        flex-direction: column;
+        background-color: #FFD700;
+        position: absolute;
+        top: 100%;
+        right: 0;
+        width: 100%;
+        padding: 1em;
+      }
+
+      .nav-links.show {
+        display: flex;
+      }
+
+      .nav-links a {
+        color: #000;
+        padding: 0.5em 0;
+      }
+
+      section {
+        padding: 2em 1em;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>I.A.B.W</h1>
+    <nav>
+      <button class="menu-toggle" onclick="toggleMenu()">☰</button>
+      <div class="nav-links" id="navLinks">
+        <a href="#news">NEWS</a>
+        <a href="#Rule">Rule</a>
+        <a href="#world">world</a>
+      </div>
+    </nav>
+  </header>
+
+  <section id="news">
+    <h2>NEWS</h2>
+    <p>ここに最新の公式ツイとか出したいね</p>
+  </section>
+
+  <section id="Rule">
+    <h2>Rule</h2>
+    <p>企画要項とか。</p>
+  </section>
+
+  <section id="world">
+    <h2>world</h2>
+    <p>世界観だと概要と被るからマットヴィルの簡易地図とか</p>
+  </section>
+
+  <script>
+    function toggleMenu() {
+      const nav = document.getElementById('navLinks');
+      nav.classList.toggle('show');
+    }
+  </script>
+</body>
+</html>
+<!DOCTYPE html>
+<html>
+  <head><meta charset='utf-8'><title>MySite</title></head>
+  <body><h1>Hello, GitHub Pages!</h1></body>
+</html>

@@ -1,0 +1,13 @@
+h1 {
+  font-size: 4em;
+  font-weight: bold;
+  text-align: center;
+  color: #000;
+  background-color: #FFD700;
+  padding: 0.5em 1em;
+  border-radius: 10px;
+  text-shadow: 2px 2px 5px rgba(0, 0, 0, 0.5);
+  animation: slideUp 1.5s ease-out forwards;
+  transform: translateY(100%);
+  opacity: 0;
+}
